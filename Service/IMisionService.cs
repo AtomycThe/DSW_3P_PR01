@@ -22,7 +22,7 @@ public class MisionService : IMisionService
 
         switch (mision.Dificultad)
         {
-            case "Facil":
+            case "Fácil":
                 break;
             case "Media":
                 break;
